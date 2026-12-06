@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "welcome",
+    "title": "Welcome to the new site",
+    "date": "2026-12-04",
+    "category": "Site",
+    "summary": "A small place for notes and projects, built by hand with plain HTML, CSS and a little JavaScript."
+  },
+  {
+    "slug": "markdown-reference",
+    "title": "Everything this blog can render",
+    "date": "2026-12-03",
+    "category": "Site",
+    "summary": "A test page that uses every markdown feature the site supports. Useful as a copy-and-paste reference."
+  },
+  {
+    "slug": "keeping-a-notebook",
+    "title": "Notes on keeping a notebook",
+    "date": "2026-11-18",
+    "category": "Notes",
+    "summary": "What I have learned from years of half-finished notebooks, and the few rules that finally stuck."
+  },
+  {
+    "slug": "a-small-static-site",
+    "title": "Building a small static site",
+    "date": "2026-11-02",
+    "category": "Projects",
+    "summary": "How this site is put together, and the handful of decisions that keep it easy to maintain."
+  },
+  {
+    "slug": "a-walk-in-december",
+    "title": "A walk in December",
+    "date": "2026-10-21",
+    "category": "Writing",
+    "summary": "A short piece about the first cold morning of the year and what it makes me notice."
+  }
+]

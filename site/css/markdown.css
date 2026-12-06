@@ -1,0 +1,59 @@
+/* ==========================================================================
+   markdown.css - styles for rendered markdown (.prose).
+   Used by blog posts and by the Markdown Lab preview, so they always match.
+   ========================================================================== */
+
+.prose { font-size: 1.125rem; line-height: 1.75; overflow-wrap: break-word; }
+
+.prose > :first-child { margin-top: 0; }
+
+.prose h1, .prose h2, .prose h3, .prose h4, .prose h5, .prose h6 {
+  margin: 2.2em 0 0.6em;
+  line-height: 1.25;
+  font-weight: normal;
+}
+.prose h1 { font-size: 2rem; }
+.prose h2 { font-size: 1.55rem; padding-bottom: 0.2em; border-bottom: 1px solid var(--rule); }
+.prose h3 { font-size: 1.25rem; font-weight: bold; }
+.prose h4, .prose h5, .prose h6 { font-size: 1.05rem; font-weight: bold; }
+
+.prose p, .prose ul, .prose ol, .prose pre, .prose blockquote, .prose table, .prose details { margin: 0 0 1.2em; }
+
+.prose ul, .prose ol { padding-left: 1.6em; }
+.prose li + li { margin-top: 0.25em; }
+.prose li > ul, .prose li > ol { margin: 0.25em 0 0; }
+
+/* Task lists: marked puts a checkbox at the start of the item */
+.prose li:has(> input[type="checkbox"]) { list-style: none; margin-left: -1.4em; }
+.prose li > input[type="checkbox"] { margin-right: 0.5em; }
+
+.prose hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+
+.prose blockquote {
+  padding: 0.1em 0 0.1em 1.2em;
+  border-left: 3px solid var(--rule);
+  color: var(--muted);
+  font-style: italic;
+}
+.prose blockquote > :last-child { margin-bottom: 0; }
+
+/* Code */
+.prose code { font-family: var(--mono); font-size: 0.88em; background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 3px; }
+.prose pre { background: var(--code-bg); padding: 1rem 1.1rem; overflow-x: auto; border-radius: 3px; line-height: 1.5; }
+.prose pre code { background: none; padding: 0; font-size: 0.88rem; }
+.prose kbd { font-family: var(--mono); font-size: 0.85em; border: 1px solid var(--rule); border-bottom-width: 2px; border-radius: 3px; padding: 0 0.3em; }
+
+/* Tables are wrapped in .table-wrap by markdown.js so wide ones scroll */
+.table-wrap { overflow-x: auto; margin: 0 0 1.2em; }
+.table-wrap table { margin: 0; }
+.prose table { border-collapse: collapse; font-size: 0.97rem; }
+.prose th, .prose td { border: 1px solid var(--rule); padding: 0.45em 0.8em; text-align: left; }
+.prose th { background: var(--surface); }
+
+/* Media */
+.prose img, .prose video { max-width: 100%; height: auto; display: block; margin: 1.5em auto; border-radius: 3px; }
+.prose p > img:only-child, .prose p > video:only-child { margin: 0 auto; }
+.prose iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; margin: 1.5em 0; }
+
+.prose details { border: 1px solid var(--rule); border-radius: 3px; padding: 0.5em 1em; }
+.prose summary { cursor: pointer; font-family: var(--sans); }
